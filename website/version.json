@@ -1,0 +1,15 @@
+{
+  "version": "8.5.2",
+  "releaseDate": "2026-12-15",
+  "electronVersion": "35.7.5",
+  "notes": [
+    "检查更新改为 jsDelivr / Fastly / Cloudflare / GitHub 四源并发竞速，最快返回即生效，解决国内网络检查更新卡住问题",
+    "单条更新线路超时缩短至 5 秒，网络异常时更快给出提示"
+  ],
+  "downloadUrl": "https://github.com/Ryan-JiangR/lumtex/releases/download/v8.5.2/LumTex-Setup.exe",
+  "sha512": "3a57b542e67ff4cf6691a7678373a27529b91c4a4340a28870ac8b906d95145b7359120eff38a1d203eb1825b154f79d1470ca87d37585e0cacba53076353a1c",
+  "patchUrl": "https://github.com/Ryan-JiangR/lumtex/releases/download/v8.5.2/LumTex-Patch.zip",
+  "patchSha512": "5ab90c6fb4d2cda4288e56836f52e372651cb87f8d62423b23f1cc0a779763acdf85cf3630b27538c29ebd82097c0f4c4e3cea9e0e3315725bd7e9db85410e39",
+  "patchSizeMb": 40.4,
+  "releasePageUrl": "https://lumtex.pages.dev"
+}
