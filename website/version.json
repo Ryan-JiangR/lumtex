@@ -1,15 +1,17 @@
 {
-  "version": "8.5.2",
-  "releaseDate": "2026-12-15",
+  "version": "8.5.3",
+  "releaseDate": "2026-12-16",
   "electronVersion": "35.7.5",
   "notes": [
-    "检查更新改为 jsDelivr / Fastly / Cloudflare / GitHub 四源并发竞速，最快返回即生效，解决国内网络检查更新卡住问题",
-    "单条更新线路超时缩短至 5 秒，网络异常时更快给出提示"
+    "修复导言区末尾带 % 注释时「仅编译当前章节」失效的问题",
+    "修复安装路径包含中文字符时差量补丁自动重启脚本可能报错的问题，并为下载增加 30 秒断流超时保护",
+    "修复开启源码—PDF 联动滚动后缩放 PDF 会意外跳回原位置的问题，以及拖拽批注移出页边时虚线框残留的问题",
+    "清理大纲、公式库与文献面板中残留的旧文案"
   ],
-  "downloadUrl": "https://github.com/Ryan-JiangR/lumtex/releases/download/v8.5.2/LumTex-Setup.exe",
-  "sha512": "3a57b542e67ff4cf6691a7678373a27529b91c4a4340a28870ac8b906d95145b7359120eff38a1d203eb1825b154f79d1470ca87d37585e0cacba53076353a1c",
-  "patchUrl": "https://github.com/Ryan-JiangR/lumtex/releases/download/v8.5.2/LumTex-Patch.zip",
-  "patchSha512": "5ab90c6fb4d2cda4288e56836f52e372651cb87f8d62423b23f1cc0a779763acdf85cf3630b27538c29ebd82097c0f4c4e3cea9e0e3315725bd7e9db85410e39",
+  "downloadUrl": "https://github.com/Ryan-JiangR/lumtex/releases/download/v8.5.3/LumTex-Setup.exe",
+  "sha512": "77e80b8ce8a018952850f4c7ca8e79ae678b3b3d5360723d59bd6dc31c95a5733bdc2eff3a4c6da793fb557e501d126ef92b54d31be6a59375c1b8b4046f3986",
+  "patchUrl": "https://github.com/Ryan-JiangR/lumtex/releases/download/v8.5.3/LumTex-Patch.zip",
+  "patchSha512": "4114bba942872cc4f2e7bd8f83de5a1539aada0a537b1feb9480831ba7d31d273f9d262dd1918369eb716fe223136db24f9b530bd8d3697548c676f9a47f3928",
   "patchSizeMb": 40.4,
   "releasePageUrl": "https://lumtex.pages.dev"
 }
