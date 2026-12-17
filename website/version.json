@@ -1,23 +1,26 @@
 {
-  "version": "8.5.4",
+  "version": "8.6.0",
   "releaseDate": "2026-12-17",
   "electronVersion": "35.7.5",
   "notes": [
-    "新增 4.6 MB 轻量热更新补丁（相比原先 40 MB 补丁缩小近 9 倍），不再重复下载不变依赖",
-    "补丁包支持 jsDelivr / Fastly / Cloudflare / GitHub 多源自动切换下载，国内直连几秒即可完成升级并自动重启"
+    "悬停 \\ref / \\eqref 支持跨文件渲染目标公式预览，悬停自定义 \\newcommand 宏显示展开定义",
+    "在 \\label、\\ref 或 \\cite 上按 F2（或右键）可跨所有 .tex 与 .bib 文件安全重命名",
+    "检测到正文缺少宏包（如 booktabs、amssymb、graphicx 等）时，编辑器顶部与右键菜单可一键补齐 \\usepackage",
+    "数学公式弹窗支持 Ctrl+V 粘贴或选择公式截图自动识别为 LaTeX",
+    "右键 TikZ 绘图代码块新增「局部快编预览」，不用编译整篇论文即可查看当前 TikZ 图形"
   ],
-  "downloadUrl": "https://github.com/Ryan-JiangR/lumtex/releases/download/v8.5.4/LumTex-Setup.exe",
-  "sha512": "3e82e8cb9e30488648aeb1316317cccd5f03b82f71e7053a78043534b93caaaaeb16fc210e4eb0e2f5b467fec3e182845b7fb2ce98d637628f2002aaa5fa5930",
-  "patchUrl": "https://github.com/Ryan-JiangR/lumtex/releases/download/v8.5.4/LumTex-Patch.zip",
-  "patchSha512": "a6e71577db78d3b355ef7987f136b20a49af04a34e5cb32b41df7a8fd5a0ae73983a0465d7e8409f9cbe488925a79590c7ab775db23e4cfd16f7c637f87c2de2",
+  "downloadUrl": "https://github.com/Ryan-JiangR/lumtex/releases/download/v8.6.0/LumTex-Setup.exe",
+  "sha512": "00b58ffb5b5c1180c3458093de84be83dd3c606e5e71c1a745dbc82b8ed7eafb1db9c308c67ef9f08db0a5552558990a12a8af06e94fa77d92143dff7610fc60",
+  "patchUrl": "https://github.com/Ryan-JiangR/lumtex/releases/download/v8.6.0/LumTex-Patch.zip",
+  "patchSha512": "ce0d9746b58b37e6376c49b799ae9b8c49c3020456f88a64f87fd46f73006db3f07b86099d202a0b4dfe9575cfad90c670e286a77c8f43e3d91bf9d2904cb657",
   "patchSizeMb": 40.4,
   "hotPatchUrls": [
     "https://cdn.jsdelivr.net/gh/Ryan-JiangR/lumtex@main/website/updates/LumTex-HotPatch.zip",
     "https://fastly.jsdelivr.net/gh/Ryan-JiangR/lumtex@main/website/updates/LumTex-HotPatch.zip",
     "https://lumtex.pages.dev/updates/LumTex-HotPatch.zip",
-    "https://github.com/Ryan-JiangR/lumtex/releases/download/v8.5.4/LumTex-HotPatch.zip"
+    "https://github.com/Ryan-JiangR/lumtex/releases/download/v8.6.0/LumTex-HotPatch.zip"
   ],
-  "hotPatchSha512": "71cf52bd7e8c3a2950de025ad68c8878dfde879c932c945cfd14337b631e5ecad77c2e82bdad498a3fa75d480a42a84f2a456dcbd894c32282397336478264e0",
+  "hotPatchSha512": "291583eecf072b8eaa22850a021d43de4b4df37e3d69bde84e7ad7961da23962616f40ade226bfa6b71257813a405eb18c6bcc5015211fa3d93b478d7a702dd3",
   "hotPatchSizeMb": 4.6,
   "releasePageUrl": "https://lumtex.pages.dev"
 }
