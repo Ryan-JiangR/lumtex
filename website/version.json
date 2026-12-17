@@ -1,17 +1,23 @@
 {
-  "version": "8.5.3",
-  "releaseDate": "2026-12-16",
+  "version": "8.5.4",
+  "releaseDate": "2026-12-17",
   "electronVersion": "35.7.5",
   "notes": [
-    "修复导言区末尾带 % 注释时「仅编译当前章节」失效的问题",
-    "修复安装路径包含中文字符时差量补丁自动重启脚本可能报错的问题，并为下载增加 30 秒断流超时保护",
-    "修复开启源码—PDF 联动滚动后缩放 PDF 会意外跳回原位置的问题，以及拖拽批注移出页边时虚线框残留的问题",
-    "清理大纲、公式库与文献面板中残留的旧文案"
+    "新增 4.6 MB 轻量热更新补丁（相比原先 40 MB 补丁缩小近 9 倍），不再重复下载不变依赖",
+    "补丁包支持 jsDelivr / Fastly / Cloudflare / GitHub 多源自动切换下载，国内直连几秒即可完成升级并自动重启"
   ],
-  "downloadUrl": "https://github.com/Ryan-JiangR/lumtex/releases/download/v8.5.3/LumTex-Setup.exe",
-  "sha512": "77e80b8ce8a018952850f4c7ca8e79ae678b3b3d5360723d59bd6dc31c95a5733bdc2eff3a4c6da793fb557e501d126ef92b54d31be6a59375c1b8b4046f3986",
-  "patchUrl": "https://github.com/Ryan-JiangR/lumtex/releases/download/v8.5.3/LumTex-Patch.zip",
-  "patchSha512": "4114bba942872cc4f2e7bd8f83de5a1539aada0a537b1feb9480831ba7d31d273f9d262dd1918369eb716fe223136db24f9b530bd8d3697548c676f9a47f3928",
+  "downloadUrl": "https://github.com/Ryan-JiangR/lumtex/releases/download/v8.5.4/LumTex-Setup.exe",
+  "sha512": "3e82e8cb9e30488648aeb1316317cccd5f03b82f71e7053a78043534b93caaaaeb16fc210e4eb0e2f5b467fec3e182845b7fb2ce98d637628f2002aaa5fa5930",
+  "patchUrl": "https://github.com/Ryan-JiangR/lumtex/releases/download/v8.5.4/LumTex-Patch.zip",
+  "patchSha512": "a6e71577db78d3b355ef7987f136b20a49af04a34e5cb32b41df7a8fd5a0ae73983a0465d7e8409f9cbe488925a79590c7ab775db23e4cfd16f7c637f87c2de2",
   "patchSizeMb": 40.4,
+  "hotPatchUrls": [
+    "https://cdn.jsdelivr.net/gh/Ryan-JiangR/lumtex@main/website/updates/LumTex-HotPatch.zip",
+    "https://fastly.jsdelivr.net/gh/Ryan-JiangR/lumtex@main/website/updates/LumTex-HotPatch.zip",
+    "https://lumtex.pages.dev/updates/LumTex-HotPatch.zip",
+    "https://github.com/Ryan-JiangR/lumtex/releases/download/v8.5.4/LumTex-HotPatch.zip"
+  ],
+  "hotPatchSha512": "71cf52bd7e8c3a2950de025ad68c8878dfde879c932c945cfd14337b631e5ecad77c2e82bdad498a3fa75d480a42a84f2a456dcbd894c32282397336478264e0",
+  "hotPatchSizeMb": 4.6,
   "releasePageUrl": "https://lumtex.pages.dev"
 }
