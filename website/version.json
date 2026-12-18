@@ -1,26 +1,15 @@
 {
-  "version": "8.6.0",
-  "releaseDate": "2026-12-17",
-  "electronVersion": "35.7.5",
+  "version": "8.6.5",
+  "releaseDate": "2026-12-18",
+  "electronVersion": "",
   "notes": [
-    "悬停 \\ref / \\eqref 支持跨文件渲染目标公式预览，悬停自定义 \\newcommand 宏显示展开定义",
-    "在 \\label、\\ref 或 \\cite 上按 F2（或右键）可跨所有 .tex 与 .bib 文件安全重命名",
-    "检测到正文缺少宏包（如 booktabs、amssymb、graphicx 等）时，编辑器顶部与右键菜单可一键补齐 \\usepackage",
-    "数学公式弹窗支持 Ctrl+V 粘贴或选择公式截图自动识别为 LaTeX",
-    "右键 TikZ 绘图代码块新增「局部快编预览」，不用编译整篇论文即可查看当前 TikZ 图形"
+    "底层架构切换为 Tauri 2 + Rust 原生引擎，安装包从 123 MB 缩减至 19.7 MB，冷启动提速 3-5 倍，常驻内存降低 60% 以上",
+    "PDF 预览改用原生二进制流传输，大论文编译刷新更流畅",
+    "内置免 Node.js 依赖的原生 MCP 服务（lumtex.exe --mcp）与事件驱动文件监听",
+    "修复 Windows 中文目录下 SyncTeX 双向定位失效及图表工作台纯 PDF 预览空白问题",
+    "旧版用户更新时自动清理旧程序并完整保留全部项目、配置与文献库"
   ],
-  "downloadUrl": "https://github.com/Ryan-JiangR/lumtex/releases/download/v8.6.0/LumTex-Setup.exe",
-  "sha512": "00b58ffb5b5c1180c3458093de84be83dd3c606e5e71c1a745dbc82b8ed7eafb1db9c308c67ef9f08db0a5552558990a12a8af06e94fa77d92143dff7610fc60",
-  "patchUrl": "https://github.com/Ryan-JiangR/lumtex/releases/download/v8.6.0/LumTex-Patch.zip",
-  "patchSha512": "ce0d9746b58b37e6376c49b799ae9b8c49c3020456f88a64f87fd46f73006db3f07b86099d202a0b4dfe9575cfad90c670e286a77c8f43e3d91bf9d2904cb657",
-  "patchSizeMb": 40.4,
-  "hotPatchUrls": [
-    "https://cdn.jsdelivr.net/gh/Ryan-JiangR/lumtex@main/website/updates/LumTex-HotPatch.zip",
-    "https://fastly.jsdelivr.net/gh/Ryan-JiangR/lumtex@main/website/updates/LumTex-HotPatch.zip",
-    "https://lumtex.pages.dev/updates/LumTex-HotPatch.zip",
-    "https://github.com/Ryan-JiangR/lumtex/releases/download/v8.6.0/LumTex-HotPatch.zip"
-  ],
-  "hotPatchSha512": "291583eecf072b8eaa22850a021d43de4b4df37e3d69bde84e7ad7961da23962616f40ade226bfa6b71257813a405eb18c6bcc5015211fa3d93b478d7a702dd3",
-  "hotPatchSizeMb": 4.6,
+  "downloadUrl": "https://lumtex.pages.dev/LumTex-Setup.exe",
+  "sha512": "5839e6cd9265cd887f7ca84f0fcb03725acf9a4efbebbbad1e8fcb65416f4df4cf75f37652d0e49975c8326394d13c8ea5d79aff5fe963cb4dd17dd1c6505da3",
   "releasePageUrl": "https://lumtex.pages.dev"
 }
