@@ -1,16 +1,14 @@
 {
-  "version": "8.6.6",
+  "version": "8.6.7",
   "releaseDate": "2026-12-19",
   "electronVersion": "",
   "notes": [
-    "更新下载支持实时百分比与已下载 MB 进度显示，支持中途真正取消下载并自动清理临时文件",
-    "校验通过并拉起安装程序后自动退出旧进程避免文件占用；主源失败自动切换备用源重试",
-    "深炭暗色主题同步切换 Windows 原生标题栏，统一命令面板主题命名",
-    "图表工作台左侧列表直接显示纯 PDF 矢量图缩略图，缓存 Python 检测结果显著提速",
-    "修复图表工作台漏扫 scripts/*.py、纯 PDF/图片隐藏框选改图栏及标注截图丢失的问题",
-    "AI 审阅与快照对比 PDF 全面改用零拷贝二进制流传输，修复设置页版本号兜底并补齐校验与备用源回退"
+    "修复图表工作台漏扫 scripts/*.py 导致已绑脚本的图表无法编辑代码与圈选改图的问题",
+    "纯 PDF 与独立图片也支持直接拖拽框选提意见，自动逆向生成对应 Python 脚本并重绘",
+    "修复纯 PDF 渲染图与大图在圈选改图时未携带红框标注截图的问题",
+    "修复设置页版本号兜底显示旧版的问题，并为设置页更新按钮补齐 SHA512 校验与备用源回退"
   ],
   "downloadUrl": "https://lumtex.pages.dev/LumTex-Setup.exe",
-  "sha512": "75841e70a4223c2b3edcba0d472f0d5f61cf556e5a56e8f52d08885318bc4bdea530f7c24c8b41d974e9df7ff3012650ced55d1a231291aedcce054e7a8c9dcf",
+  "sha512": "95ae333ffcf703e3ac7051514cf8f837e2cc356dec1e6519255e6717136add9547fb354c4e73149cd795dddbba1fb5c9e7973b24687cf2aeb9fd52bd53c5fbad",
   "releasePageUrl": "https://lumtex.pages.dev"
 }
