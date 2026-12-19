@@ -7,10 +7,10 @@
     "校验通过并拉起安装程序后自动退出旧进程避免文件占用；主源失败自动切换备用源重试",
     "深炭暗色主题同步切换 Windows 原生标题栏，统一命令面板主题命名",
     "图表工作台左侧列表直接显示纯 PDF 矢量图缩略图，缓存 Python 检测结果显著提速",
-    "AI 审阅与快照对比 PDF 全面改用零拷贝二进制流传输，并优化长论文输入防抖、首屏 PDF 加载与沙盒资源硬链接",
-    "修复设置页版本号兜底显示旧版的问题，并为设置页更新按钮补齐 SHA512 校验与备用源回退"
+    "修复图表工作台漏扫 scripts/*.py、纯 PDF/图片隐藏框选改图栏及标注截图丢失的问题",
+    "AI 审阅与快照对比 PDF 全面改用零拷贝二进制流传输，修复设置页版本号兜底并补齐校验与备用源回退"
   ],
   "downloadUrl": "https://lumtex.pages.dev/LumTex-Setup.exe",
-  "sha512": "1b205f75a57500e131371b6d498ef5faf79e1a7cd5d3876fb32ade725314cd3cd0d250d31aadf125e7b2afc47e94944e23177e2d3695a803ab8f34923d9beb7f",
+  "sha512": "75841e70a4223c2b3edcba0d472f0d5f61cf556e5a56e8f52d08885318bc4bdea530f7c24c8b41d974e9df7ff3012650ced55d1a231291aedcce054e7a8c9dcf",
   "releasePageUrl": "https://lumtex.pages.dev"
 }
