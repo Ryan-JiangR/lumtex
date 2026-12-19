@@ -1,15 +1,15 @@
 {
-  "version": "8.6.5",
-  "releaseDate": "2026-12-18",
+  "version": "8.6.6",
+  "releaseDate": "2026-12-19",
   "electronVersion": "",
   "notes": [
-    "底层架构切换为 Tauri 2 + Rust 原生引擎，安装包从 123 MB 缩减至 19.7 MB，冷启动提速 3-5 倍，常驻内存降低 60% 以上",
-    "PDF 预览改用原生二进制流传输，大论文编译刷新更流畅",
-    "内置免 Node.js 依赖的原生 MCP 服务（lumtex.exe --mcp）与事件驱动文件监听",
-    "修复 Windows 中文目录下 SyncTeX 双向定位失效及图表工作台纯 PDF 预览空白问题",
-    "旧版用户更新时自动清理旧程序并完整保留全部项目、配置与文献库"
+    "更新下载支持实时百分比与已下载 MB 进度显示，支持中途真正取消下载并自动清理临时文件",
+    "校验通过并拉起安装程序后自动退出旧进程避免文件占用；主源失败自动切换备用源重试",
+    "深炭暗色主题同步切换 Windows 原生标题栏，统一命令面板主题命名",
+    "图表工作台左侧列表直接显示纯 PDF 矢量图缩略图，缓存 Python 检测结果显著提速",
+    "AI 审阅与快照对比 PDF 全面改用零拷贝二进制流传输，并优化长论文输入防抖、首屏 PDF 加载与沙盒资源硬链接"
   ],
   "downloadUrl": "https://lumtex.pages.dev/LumTex-Setup.exe",
-  "sha512": "5839e6cd9265cd887f7ca84f0fcb03725acf9a4efbebbbad1e8fcb65416f4df4cf75f37652d0e49975c8326394d13c8ea5d79aff5fe963cb4dd17dd1c6505da3",
+  "sha512": "09b86bf40910572037923c3e4ae3b91640962a20d02778b8c77bdc48b48de49e423909b97d60e12d0981753081e36b0bf67f835339782c6f2b373ce72686fe59",
   "releasePageUrl": "https://lumtex.pages.dev"
 }
